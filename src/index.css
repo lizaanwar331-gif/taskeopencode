@@ -1,0 +1,47 @@
+/* ============================================================
+   GLOBAL STYLES & THEME
+   ============================================================ */
+
+:root {
+  /* Color theme */
+  --color-bg: #f7f8fc;
+  --color-surface: #ffffff;
+  --color-text: #1f2933;
+  --color-muted: #6b7280;
+  --color-primary: #6c5ce7;
+  --color-primary-dark: #5849c4;
+  --color-accent: #00cec9;
+  --color-conditions: #ff7675;
+  --color-loops: #fdcb6e;
+  --color-functions: #74b9ff;
+
+  --radius: 14px;
+  --shadow: 0 10px 30px rgba(31, 41, 51, 0.08);
+  --shadow-hover: 0 18px 45px rgba(31, 41, 51, 0.16);
+  --max-width: 1000px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  /* Smooth scrolling for the CTA anchor links */
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", "Inter", system-ui, -apple-system, sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
