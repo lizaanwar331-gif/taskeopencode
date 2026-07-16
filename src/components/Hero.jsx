@@ -9,7 +9,7 @@ function Hero() {
       <div className="container hero__inner">
         <h1 className="hero__title">Learn JavaScript Basics the Easy Way</h1>
         <p className="hero__subtitle">
-          A , beginner-friendly introduction to three core ideas you'll
+          A introduction to three core ideas you'll
           use in every program: <strong>Conditions</strong>,{' '}
           <strong>Loops</strong>, and <strong>Functions</strong>.
         </p>
